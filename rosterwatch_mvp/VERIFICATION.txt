@@ -1,0 +1,8 @@
+RosterWatch Final Deployment Source Refresh Verification
+CMS latest-release catalog resolver: PASS
+OIG latest complete LEIE resolver: PASS
+Last-known-good CMS/LEIE fallback: PASS
+Targeted CMS NPI lookup retained: PASS
+No CMS dataset UUID hard-coded in app.py: PASS
+Python compile: PASS
+App import/database initialization smoke test: PASS
